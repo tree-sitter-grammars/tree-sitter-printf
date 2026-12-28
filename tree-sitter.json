@@ -1,19 +1,18 @@
 {
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
   "grammars": [
     {
       "name": "printf",
-      "scope": "source.printf",
       "title": "printf format",
+      "scope": "source.printf",
+      "file-types": null,
       "highlights": "queries/highlights.scm"
     }
   ],
   "metadata": {
-    "description": "printf format grammar for tree-sitter",
     "version": "0.5.1",
     "license": "ISC",
-    "links": {
-      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-printf"
-    },
+    "description": "printf format grammar for tree-sitter",
     "authors": [
       {
         "name": "Peter Stuifzand"
@@ -22,6 +21,19 @@
         "name": "ObserverOfTime",
         "email": "chronobserver@disroot.org"
       }
-    ]
+    ],
+    "links": {
+      "repository": "https://github.com/tree-sitter-grammars/tree-sitter-printf"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
   }
 }
