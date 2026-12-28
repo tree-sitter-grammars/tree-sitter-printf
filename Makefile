@@ -1,6 +1,7 @@
 LANGUAGE_NAME := tree-sitter-printf
 HOMEPAGE_URL := https://github.com/tree-sitter-grammars/tree-sitter-printf
 VERSION := 0.5.1
+DESCRIPTION := printf format grammar for tree-sitter
 
 # repository
 SRC_DIR := src
